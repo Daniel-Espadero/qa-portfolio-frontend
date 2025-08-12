@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+# Playwright
+playwright-js/playwright-report/
+playwright-js/test-results/
+# Cypress
+cypress-js/cypress/screenshots/
+cypress-js/cypress/videos/
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,8 @@
+{
+  "name": "cypress-js",
+  "private": true,
+  "version": "0.1.0",
+  "devDependencies": {
+    "cypress": "^13.7.0"
+  }
+}
